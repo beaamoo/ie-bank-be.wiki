@@ -130,7 +130,7 @@ The application comprises three primary components:
 These components work together to provide a complete banking management system. Interfaces between the Back End and Front End, as well as between the application and the Infrastructure, are maintained through HTTP API calls.
 
 ## 4.2 System Environments  
-- **Local Environment:**Where the app is developed and tested locally.
+- **Local Environment:** Where the app is developed and tested locally.
 
 - **Development Environment:** Where the application is designed, coded, and tested by developers.
 
@@ -232,7 +232,7 @@ Backend API Interaction: The frontend communicates with the backend through a se
 - Bank account CRUD operations.
 - Transaction management.
 
-**Database Interface: **The backend system connects to a database for storing and retrieving bank account and transaction-related data. SQLAlchemy is employed for database operations, ensuring smooth interactions.
+**Database Interface:** The backend system connects to a database for storing and retrieving bank account and transaction-related data. SQLAlchemy is employed for database operations, ensuring smooth interactions.
 
 **Infrastructure Interface:** The system integrates with Azure for deployment. Bicep-defined infrastructure-as-code files specify the necessary Azure resources and configurations for application deployment.
 
@@ -272,15 +272,15 @@ At this stage the application is designed to perform the primary functions with 
 
 - Authorization: Once authenticated, users should have specific permissions based on their roles, ensuring they can only perform actions they are authorized to
 
-- **Data Encryption:** Sensitive data, including passwords and transaction data, must be encrypted both in transit and at rest to protect against unauthorized access.
+- Data Encryption: Sensitive data, including passwords and transaction data, must be encrypted both in transit and at rest to protect against unauthorized access.
 
 ## Availability
 
-**Primary Availability:** The application should be available for IE Corp users during normal business hours and extended hours for core services.
+- **Primary Availability:** The application should be available for IE Corp users during normal business hours and extended hours for core services.
 
-**Scheduled Maintenance:** Maintenance windows are established during off-peak hours to minimize customer disruption. Routine maintenance and updates should be transparent to users.
+- **Scheduled Maintenance:** Maintenance windows are established during off-peak hours to minimize customer disruption. Routine maintenance and updates should be transparent to users.
 
-**Recovery Time Objective (RTO): ** In the event of an outage, the application should aim to recover and be operational within a defined timeframe, minimizing downtime.
+- **Recovery Time Objective (RTO):** In the event of an outage, the application should aim to recover and be operational within a defined timeframe, minimizing downtime.
 
 ## Reliability
 
@@ -290,11 +290,11 @@ At this stage the application is designed to perform the primary functions with 
 
 ## Recoverability
 
-**Data Restoration:** Data must be restorable in case of data corruption or loss.
+- **Data Restoration:** Data must be restorable in case of data corruption or loss.
 
-**System Restoration:** The application should be capable of restoring normal functions in the event of a system failure.
+- **System Restoration:** The application should be capable of restoring normal functions in the event of a system failure.
 
-**Recovery Time:** In the event of a system failure, recovery processes should aim to restore full functionality within a defined time period.
+- **Recovery Time:** In the event of a system failure, recovery processes should aim to restore full functionality within a defined time period.
 
 ## Business Continuity
 - Resumption of Normal Service: The system should be able to resume normal operations as quickly as possible.
@@ -313,7 +313,7 @@ Maintenance and support requirements are integral to the application's ongoing o
 
 ## Static and Dynamic Numerical Requirements
 
-- **Number of Simultaneous Users: ** The system should support simultaneous users without degrading performance.
+- **Number of Simultaneous Users:** The system should support simultaneous users without degrading performance.
 
 - **Size of Tables:** The database should efficiently manage tables with a specific tasks or transactions per unit of time without performance degradation.
 
