@@ -33,7 +33,8 @@ The decision to develop this software upgrade is rooted in the need to remain co
 
 - **Original Developer:** Alvaro Guadamillas Herranz, Senior Software Engineer, the original developer of the application and an integral member of the team for knowledge transfer and consultation on the existing codebase.
 
-**Technical Management and Control: ** The project will follow the GitHub Flow, with version control, code review, and pull request-based development. This approach ensures collaboration, code quality, and progress tracking. The project will embrace agile principles, facilitating adaptability to changing requirements and encouraging regular communication between team members. The team will adhere to industry standards and best practices in software development, ensuring code quality, security, and maintainability. Unit and functional testing will be integral to the development process. A detailed project plan will be created, outlining the timeline, milestones, and cost estimates. Regular reviews will be conducted to ensure adherence to these parameters.
+**Technical Management and Control: ** 
+The project will follow the GitHub Flow, with version control, code review, and pull request-based development. This approach ensures collaboration, code quality, and progress tracking. The project will embrace agile principles, facilitating adaptability to changing requirements and encouraging regular communication between team members. The team will adhere to industry standards and best practices in software development, ensuring code quality, security, and maintainability. Unit and functional testing will be integral to the development process. A detailed project plan will be created, outlining the timeline, milestones, and cost estimates. Regular reviews will be conducted to ensure adherence to these parameters.
 
 # 3.0 Assumptions, Constraints, Schedule and Design 
 ## 3.1 Assumptions  
@@ -90,6 +91,9 @@ The system is required to comply with banking regulations and data protection po
 In essence, these requirements establish the boundaries within which the banking system functions. It is imperative that developers, DevOps personnel, and Software Engineers possess a thorough understanding of these requirements to guarantee the system's successful development, deployment, and operation.
 
 ## 3.3 Schedule  
+
+<img width="865" alt="Screenshot 2023-10-15 at 15 52 44" src="https://github.com/beaamoo/ie-bank-be/assets/118908954/c9f011f4-84d6-4341-aa22-041e23535854">
+
 | Task                                     | Schedule                               |
 |------------------------------------------|----------------------------------------|
 | 1. Requirements Analysis and Refinement   | September 10th to September 20th      |
@@ -255,12 +259,7 @@ Data Warehousing: While not explicitly mentioned in the structure, the applicati
 
 # 8.0 Operational Requirements  
 
-## 8.1 Security, Availability, Reliability, Recoverability and Business Continuity Describe the attributes of each of the topics listed  
-• Security - describe the requirements for application system security controls; such  as authentication and authorization 
-• Availability - System availability is the time when the application must be  available for use and times that are most acceptable for maintenance. 
-• Reliability - Reliability is the probability that the system will be able to process  work correctly and completely without being aborted.  
-• Recoverability - Recoverability is the ability to restore function and data in the  event of a failure and amount of time to restore functions after failure. 
-• Business Continuity - Business continuity requirements capture the features and  actions pertaining to resumption of normal service, critical functions and  protection of data in the event of a catastrophic event.  
+## 8.1 Security, Availability, Reliability, Recoverability and Business Continuity
 
 ## Security
 
@@ -311,7 +310,7 @@ Maintenance and support requirements are integral to the application's ongoing o
 
 ## Static and Dynamic Numerical Requirements
 
-- **Number of Simultaneous Users: **The system should support simultaneous users without degrading performance.
+- **Number of Simultaneous Users: ** The system should support simultaneous users without degrading performance.
 
 - **Size of Tables:** The database should efficiently manage tables with a specific tasks or transactions per unit of time without performance degradation.
 
@@ -399,7 +398,9 @@ The core data structure in the bank system is centered around the "Account" clas
 - `__repr__`: Generates a string representation of the account, primarily displaying the account number.
 - `__init__`: Initializes the account with a name and currency. It also generates a random 20-digit account number and sets default values for balance and status.
 
-This class model serves as the fundamental structure for managing bank accounts within the system. It encapsulates the crucial attributes and behaviors associated with a bank account.
+This class model serves as the fundamental structure for managing bank accounts within the system. It encapsulates the crucial attributes and behaviours associated with a bank account.
+
+<img width="401" alt="Screenshot 2023-10-15 at 23 37 43" src="https://github.com/beaamoo/ie-bank-be/assets/118908954/eeee1ef4-0883-4bcf-b3e5-8e352a4fb6bc">
 
 ### Class Diagram
 
@@ -477,11 +478,13 @@ Testing milestones align with development sprints, including unit tests, integra
  
 
 # 11.0 Appendices  
-<img width="865" alt="Screenshot 2023-10-15 at 15 52 44" src="https://github.com/beaamoo/ie-bank-be/assets/118908954/c9f011f4-84d6-4341-aa22-041e23535854">
+
 
 <img width="857" alt="Screenshot 2023-10-14 at 14 55 17" src="https://github.com/beaamoo/ie-bank-be/assets/118908954/83d1be2b-d070-4cde-af62-a9429f93e1e5">
 
 <img width="658" alt="Screenshot 2023-10-14 at 14 55 30" src="https://github.com/beaamoo/ie-bank-be/assets/118908954/00068185-2847-46ee-bd74-a5c2b4978888">
+
+
 
 
 
