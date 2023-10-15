@@ -68,20 +68,28 @@ It is important to regularly monitor these assumptions throughout the project's 
 ## 3.2 Constraints  
 The IE Bank Account Management System software upgrade faces several high-level constraints that shape the design and development process. These constraints are essential considerations for the project and may influence the design and implementation of the software. The identified constraints include:
 
-Standards Imposed on the Solution: The software must adhere to industry standards, including banking and security standards, to ensure compliance and data integrity.
+Standard Constraints:
+The deployment of resources occurs within the Microsoft Azure environment, necessitating compliance with Azure's resource deployment schemas and cloud-native application best practices. GitHub Actions will be responsible for orchestrating the deployment to Azure Cloud, requiring adherence to specific formatting guidelines.
 
-Schedule: The project operates under a predefined timeline, and any delays in the development process may have implications on the release date.
+Time and Budget Constraints:
+The project's delivery deadline is set for October 15th at 11:59 pm. Additionally, resource allocation is restricted to the predefined resource group assigned to the developers.
+
+Required Tools:
+Backend:
+The backend is developed using Python, with a specific focus on the Flask Framework, and incorporates a PostgreSQL database for persistent data storage.
+
+Frontend:
+The frontend is constructed using Vue.js, serving as the framework for creating various webpages for end-users and managing interactions with the backend.
+
+Infrastructure:
+To provision the necessary resources on Azure, we utilize Bicep technologies, streamlining resource deployment.
+
+Furthermore, GitHub serves as our version control repository, housing all application code. GitHub Actions automates resource creation and deployment to Azure.
+
+Azure remains our chosen cloud platform for hosting and managing the mentioned resources.
 
 Budget: As a student project the upgrade is subject to budgetary limitations, and cost control is essential throughout the development cycle.
 Preferred Software Programming Language(s): The project is required to utilize Vue.js for the front end and Python for the backend, as these are the preferred languages for the bank.
-
-Required Development Tools: Specific development tools and software (e.g., version control systems, integrated development environments) are mandated for consistency and efficiency.
-
-Handling of Security Requirements: Stringent security and data protection requirements must be maintained, which may affect the software's design and functionality.
-
-Potential Risks: Project risks, such as unexpected technical challenges, must be considered and addressed, which may lead to alterations in the project plan.
-
-Policy and Regulation: The software must align with applicable laws and regulations in the banking and financial industry, and any changes in these requirements will necessitate corresponding changes in the software design.
 
 ## 3.3 Schedule  
 Tasks: Schedule of Tasks for Developing Each Deliverable Item:
@@ -134,9 +142,7 @@ October 14th
 
 # 4.0 General System Description  
 ## 4.1 System Context  
-Specify whether the software is totally self-contained or is a component of a larger  software package. Describe the functions of each component and identify the respective  interfaces  
-
-The IE Corp Bank Management Application is not entirely self-contained; it functions as a part of a larger software ecosystem. The application comprises three primary components:
+The application comprises three primary components:
 
 Back End (ie-bank-be): This component handles the server-side operations, including API functionalities, database management, and business logic. It interacts with the Front End and interfaces with the Infrastructure components through APIs.
 
@@ -147,15 +153,11 @@ Infrastructure (ie-bank-infra): The infrastructure component is responsible for 
 These components work together to provide a complete banking management system. Interfaces between the Back End and Front End, as well as between the application and the Infrastructure, are maintained through HTTP API calls.
 
 ## 4.2 System Environments and Modes  
-Describe the environments the proposed system requires; such as: test, development,  production, etc. Modes could consist of recovery, standby, outage, debug, etc.  
-The proposed system operates in multiple environments to facilitate various phases of development and usage. These include:
-
 Development Environment: Where the application is designed, coded, and tested by developers.
 
 User Acceptance Testing (UAT) Environment: Mimics the production environment for pre-release testing.
 
 Production Environment: The live environment where customers access the application for their banking needs, is a possible future integration not primarily part of the update described here.
-The system also operates in different modes, including normal operation, recovery, standby, debugging, and handling outages. Each mode serves a specific purpose in the software development and maintenance life cycle.
 
 ## 4.3 User Characteristics  
 Describe those characteristics of the end users that have an effect on the specific  requirements of the software. Some items to consider include:  
