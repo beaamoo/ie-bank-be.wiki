@@ -191,36 +191,50 @@ Software Coding Standards: A well-defined set of coding standards and practices 
 
 Reports and Review Standards: The project integrates regular review and audit standards as part of its development process. Reviews occur at various stages, and audits are performed to evaluate compliance with established criteria. These processes guarantee that code, documentation, and configurations meet the specified standards and project objectives. The application structure, including the test components and infrastructure (ie-bank-infra), supports these review and audit standards.
 
-# 5.0 Functional Requirements  
-These requirements should describe high-level business functions performed by the  system. Each requirement should be uniquely numbered and identified for traceability.  
-• Describe engineering algorithms and business rules to be used in general terms  • Describe sources of inputs (manual data entry, read files, etc.) 
-• Describe the range of validity of input and validation  
-• Describe any processing requirements: such as validity checks, sequence of  operations, error handling, or responses to abnormal situations and degraded  operations  
-• Describe the outputs required: such as report formats, plotting, etc. 
-• Requirements Traceability Matrix: A Requirements Traceability Matrix (RTM)  helps track the requirements and features of the software throughout the software  process. 
+# 5.0 Functional Requirements
 
 ## 5.1 Engineering Algorithms and Business Rules:
-FR-01: The system must implement algorithms and business rules for account management, including account creation, modification, and deletion. Business rules should define user roles and permissions in general terms, such as administrator rights to edit accounts.
+FR-01: The system must implement algorithms and business rules for account management, including account creation, modification, and deletion. Business rules define user roles and permissions in general terms, such as administrator rights to edit accounts and have been implemented with branch protection rules and access to Azure resource settings.
+
 ## 5.2 Sources of Inputs and Validation:
-FR-02: Inputs for account management can come from manual data entry by administrative users through the back end's routes. Input data must undergo validation checks for accuracy, format, and data integrity.
+FR-02: Inputs for account management can come from manual data entry by administrative users through the frontend of the app. Input data must undergo validation checks for accuracy, format, and data integrity.
+
 ## 5.3 Range of Validity of Input and Validation:
-FR-03: The system must ensure that account data input falls within valid ranges, adheres to data types, and complies with banking standards and regulations. Validity checks should be applied to prevent incorrect or inconsistent data from being processed.
+FR-03: The system must ensure that account data input falls within valid ranges, adheres to data types, and complies with banking standards and regulations. Validity checks are applied to prevent incorrect or inconsistent data from being processed.
+
 ## 5.4 Processing Requirements:
 FR-04: Validity checks must be implemented to ensure that account management operations are accurate, complete, and secure. Sequence of operations should include user authentication, data retrieval, data modification, and transaction processing through the back end routes.
+
 FR-05: The system must incorporate robust error handling mechanisms to address abnormal situations. When an error occurs during account management, informative error messages must be generated to guide users and administrators.
+
 FR-06: In cases of degraded operations, the system should provide a limited but functional set of features to ensure continuity. For example, in case of a database failure, the system should allow viewing account data even if account modifications are temporarily disabled.
 ## 5.5 Outputs Required:
 FR-07: The system must generate reports in common formats, such as PDF and CSV, to provide administrators with transaction summaries, account changes, and audit logs. These reports are accessible through the back end's routes.
+
 FR-08: The system must provide an interface for administrators to view detailed transaction history and account information. This data is obtained from the database models stored in the back end.
+
 ## 5.6 Requirements Traceability Matrix (RTM):
 A Requirements Traceability Matrix (RTM) will be maintained to track the requirements and features of the software throughout the software development process. Each requirement is uniquely numbered for traceability, making it easier to monitor the status and implementation of each requirement in the context of the application's components and structure.
+
+| Requirement ID | Requirement Description | Implementation Status |
+|---------------|--------------------------|-----------------------|
+| REQ-001       | Users can access the home page. | Implemented |
+| REQ-002       | Users can navigate to the accounts page. | Implemented |
+| REQ-003       | Users can view a list of user accounts. | Implemented |
+| REQ-004       | Users can add user accounts with the necessary fields. | Implemented |
+| REQ-005       | Account information is stored in the backend. | Implemented |
+| REQ-006       | User account information is stored securely. | Implemented |
+| REQ-007       | Application is responsive and user-friendly. | Implemented |
+| REQ-008       | Users can delete user accounts. | Implemented |
+| REQ-009       | Users can edit user accounts. | Implemented |
 
 
 # 6.0 Interface Requirements 
 
 ## 6.1 Major Interfaces between System and Users: 
-The IE Corp Bank Management Application interfaces with various users and external components. These interfaces include:
+
 User Interface (UI): The primary interface between the system and end-users. It encompasses the front-end component (ie-bank-fe), where customers interact with their bank accounts, and the back-end component (ie-bank-be), where administrators manage accounts.
+
 ## 6.2 Descriptions of Interfaces to External Components:
 
 IE Bank API (External API): The application interacts with an external component, the IE Bank API, which serves as an interface to core banking functionalities. This API allows the application to access critical banking services and data securely.
@@ -233,7 +247,7 @@ Database Interface (PostgreSQL): The back-end component interfaces with the Post
 The IE Corp Bank Management Application relies on specific data sources and repositories to function effectively.
 
 Data Sources:
-User Inputs: Data is sourced from user inputs, both from customers through the front end and administrative users through the back end. These inputs include account information, transactions, and settings.
+User Inputs: Data is sourced primarily from user inputs through the frontend. These inputs include account information, transactions, and settings.
 
 IE Bank API: The external IE Bank API serves as a vital data source, providing real-time account and transaction data for display and management.
 
@@ -260,8 +274,11 @@ Data Warehousing: While not explicitly mentioned in the structure, the applicati
 ## 8.1.1 Security
 
 At this stage the application is designed to perform the primary functions with loose security requirements. In future upgrades could include meet stringent security requirements such as:
+
 Authentication: Users must be securely authenticated before accessing their accounts. This involves verifying user credentials, such as usernames and passwords.
+
 Authorization: Role-based access control ensures that only authorized users can perform specific actions and access certain data.
+
 Data Encryption: Sensitive data, including passwords and transaction data, must be encrypted both in transit and at rest to protect against unauthorized access.
 
 ## 8.1.2 Availability
@@ -287,12 +304,9 @@ System Restoration: The application should be capable of restoring normal functi
 Recovery Time: In the event of a system failure, recovery processes should aim to restore full functionality within a defined time period.
 
 ## 8.1.5 Business Continuity
-
-Resumption of Normal Service: The system should be able to resume normal operations as quickly as possible.
-
-Critical Functionality: Critical functions, such as access to essential account data, must be prioritized and available during recovery.
-
-Data Protection: Measures should be in place to protect customer and transaction data during catastrophic events, ensuring data integrity.
+- Resumption of Normal Service: The system should be able to resume normal operations as quickly as possible.
+- Critical Functionality: Critical functions, such as access to essential account data, must be prioritized and available during recovery.
+- Data Protection: Measures should be in place to protect customer and transaction data during catastrophic events, ensuring data integrity.
 
 ## 8.2 Maintenance and Support 
 
@@ -309,7 +323,7 @@ Maintenance and support requirements are integral to the application's ongoing o
 
 ## 8.3.1 Static and Dynamic Numerical Requirements
 
-Number of Simultaneous Users: The system should support a defined number of simultaneous users without degrading performance.
+Number of Simultaneous Users: The system should support simultaneous users without degrading performance.
 
 Size of Tables: The database should efficiently manage tables with a specific tasks or transactions per unit of time without performance degradation.
 
@@ -350,24 +364,46 @@ Homepage and Account Creation Features Development Review:
 - Description: This review examines the development of the homepage and account creation features within the front-end component. It assesses adherence to design specifications and functionality.
 - Pass/Fail Criteria: The homepage and account creation features should be developed as per specifications, without major functionality gaps or issues.
 
-# 9.0 Software Modeling 
-## 9.1 Use Case and Sequential model 
-Add Use Case and Sequence diagram/s and explain each use case. This sample table can be useful to qualify each use case. 
+# 9.0 Software Modeling
 
-## 9.2 Class model 
-Add Class diagram/s depicting the software. 
+## 9.1 Use Case and Sequential Model
+
+| Use Case ID | Use Case Description |
+|-------------|-----------------------|
+| UC-001      | **Add Bank Account**<br>
+  - User can add a new bank account.
+  - Inputs: Currency, Name, Country.
+  - Outputs: Confirmation message.
+
+| UC-002      | **Delete Bank Account**<br>
+  - User can delete an existing bank account.
+  - Inputs: Select the account to delete.
+  - Outputs: Confirmation message.
+
+| UC-003      | **Edit Bank Account**<br>
+  - User can edit an existing bank account's details.
+  - Inputs: Select the account to edit, modify Currency, Name, or Country.
+  - Outputs: Confirmation message.
+
+| UC-004      | **View Bank Account Details**<br>
+  - User can view details of a bank account.
+  - Inputs: Select the account to view.
+  - Outputs: Display Currency, Name, Country.
+
+## 9.2 Class Model
+
+### Class Diagram
+<img width="857" alt="Screenshot 2023-10-14 at 14 55 17" src="https://github.com/beaamoo/ie-bank-be/assets/118908954/83d1be2b-d070-4cde-af62-a9429f93e1e5">
+
+<img width="658" alt="Screenshot 2023-10-14 at 14 55 30" src="https://github.com/beaamoo/ie-bank-be/assets/118908954/00068185-2847-46ee-bd74-a5c2b4978888">
+
 
 # 10.0 SQA Requirements 
 SQA Requirements vary based on Software Type and target TRL. Before completing this  section, the author should review the requirements.
+
 In the context of the IE Corp Bank Management Application, Software Quality Assurance (SQA) requirements play a vital role in ensuring the quality and reliability of the software. GitHub workflows and Azure are integral parts of the development and quality assurance process.
 
 ## 10.1 Quality Plan 
-Software development organizations should have well-defined and documented  procedures in this area that can be referenced. Otherwise, the processes to be used are  described.  
-• Change Control: Describes how changes to the project scope are controlled, and  who approves these. 
-• Configuration Management: Describes how multiple development builds of the  software are tracked to avoid confusion. 
-• Release Control: Describes pass/fail criteria for releasing software. Includes a  description of how the developer ensures that the software works properly  (verification), and that the product meets the requirements (validation). 
-• Testing Description: Describes how the developer plans for and executes testing,  both incrementally during development and for the entire product before delivery.  Test objectives and responsibilities are given for all testing levels, such as testing  of modules, unit testing, and integration testing.  
-• Defect Tracking: Describes how the developer tracks and resolves software  defects. 
 
 Change Control: Change control procedures are essential for managing changes to the project scope effectively. In the context of the application, GitHub workflows are leveraged for change control. The process includes:
 
@@ -402,23 +438,54 @@ GitHub Issues: GitHub's issue tracking system is used for logging and tracking s
 Azure Application Insights: Azure Application Insights may capture telemetry data to identify and address runtime errors and issues, ensuring that the software operates reliably in the production environment.
 
 These SQA requirements, supported by GitHub workflows and Azure tools, enable the IE Corp Bank Management Application to maintain high-quality software throughout its development, testing, and deployment phases. The combined use of version control, automated testing, and continuous monitoring ensures a robust and reliable software product.
+
 ## 10.2 Test Plan  
-• Description: If the developer's approach to testing is already documented in the  Quality Plan, that description is referenced here. Otherwise, the processes to be  used are described. The following Test Plan sections contain a project-specific  description of testing for this project. 
-• Testing Approach: A general overview of the plan for testing the entire system is  given here. Included are how each major group of software features will be tested,  major testing activities, techniques, and testing tools to be used. 
-• Testing Tasks to be Performed: This list enables management to make decisions  on the resources and time needed for testing. Also includes the responsible  individuals or organisations. 
+
+• Testing Approach: The testing approach for the entire system involves a comprehensive evaluation of the software. This includes testing various features and components. Major testing activities include unit testing, functional testing and user acceptance testing. Testing tools like pytest and coverage analysis will be utilized.
+
+• Testing Tasks to be Performed: The testing tasks include test case design, test execution, defect reporting, and test data management. Responsible individuals include the development team defined above.
 
 ## 10.3 Testing Schedule:  
-Includes tasks and major milestones. Milestone examples are start and end of module or  system tests, system builds, test script creation, and regression testing. These dates are  integrated into the master project schedule. 
+The testing schedule for the IE Corp Bank Management Application includes the following tasks and major milestones:
+
+Start of Module Testing: Scheduled for September 25, 2023
+End of Module Testing: Targeted for September 28, 2023
+System Build Initiation: Planned for September 31, 2023
+Test Script Creation: Set to begin on October 1, 2023
+Deploying UAT Testing: Commencing on October 5, 2023
+
+These milestone dates are seamlessly integrated into the master project schedule to ensure efficient management of the testing phase. 
 
 ## 10.4 Documentation Plan
-• Planned Documentation: List and description of items such as user manual  (including installation instructions and solved example problems), on-line help,  programmer's manual, administrator's manual, specifications, and design  documents. For each document, the plan provides an outline or table of contents  with enough detail to support an accurate estimate of the effort required to  produce it. 
-• Documentation Schedule: Milestones for developing and testing the  documentation, including the names of people and resources to be used. These are  integrated into the master project schedule. 
+For the Bank Account Management App, the planned documentation is as follows, with reference to the System Requirement Report (SRD) for updates, and the rest for future implementations:
+
+- User Manual (Updated)
+- Installation Instructions (Updated)
+- Solved Example Problems (Updated)
+- Online Help (Future Implementation)
+- Detailed User Assistance
+- FAQs and Troubleshooting
+- Programmer's Manual (Future Implementation)
+- Code Documentation
+- Developer Guidelines
+- Administrator's Manual (Future Implementation)
+- System Maintenance Procedures
+- User Management
+- Specifications Document (Future Implementation)
+- Detailed System Requirements
+- Functional and Non-functional Requirements
+- Design Documents (Future Implementation)
+- Architectural Overview
+- User Interface Design
 
 ## 10.5 Delivery, Installation, and Acceptance 
-Describes how the software product and associated deliverables will be accepted by  <stakeholders> and specific end-users, and how the software will be placed into full  operation. 
-• Installation: Describes the planned method for installation: done by the user  independently, done by customer company internal IT services, done by an  external contractor. Specifies the handling of such items as data transfer from  prior releases, and the presence of software elements from prior releases. 
-• Usability: Describes items that will ensure the user-friendliness of the software.  
-• Acceptance: Describe the acceptance criterion for the system to be deployed into  the production environment.  
+In the context of the IE Corp Bank Management Application, the delivery and acceptance of the software product will follow these guidelines:
+
+Installation: The planned method for installation will be a collaborative effort. Users will have the option to install the software independently using provided installation instructions. Alternatively, customer company internal IT services can assist in the installation process. In some cases, external contractors may be employed for installation. The installation process will consider data transfer from prior releases, ensuring a smooth transition for existing users. Compatibility with software elements from prior releases will be maintained.
+
+Usability: The software will prioritize user-friendliness. The user interface will be designed with a focus on ease of use and efficiency. User feedback and testing will be essential in fine-tuning usability aspects.
+
+Acceptance: The acceptance criteria for deploying the system into the production environment will be defined in the Software Requirement Document (SRD). Stakeholders and specific end-users will participate in testing to ensure that the software meets the specified functional and non-functional requirements. Once the defined acceptance criteria are met, the software will be considered ready for full operation. 
 
 # 11.0 Appendices  
 <img width="865" alt="Screenshot 2023-10-15 at 15 52 44" src="https://github.com/beaamoo/ie-bank-be/assets/118908954/c9f011f4-84d6-4341-aa22-041e23535854">
