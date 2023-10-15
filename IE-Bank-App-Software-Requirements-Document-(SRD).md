@@ -95,8 +95,6 @@ In essence, these requirements establish the boundaries within which the banking
 
 ## 3.3 Schedule  
 
-<img width="865" alt="Screenshot 2023-10-15 at 15 52 44" src="https://github.com/beaamoo/ie-bank-be/assets/118908954/c9f011f4-84d6-4341-aa22-041e23535854">
-
 | Task                                     | Schedule                               |
 |------------------------------------------|----------------------------------------|
 | 1. Requirements Analysis and Refinement   | September 10th to September 20th      |
@@ -106,6 +104,8 @@ In essence, these requirements establish the boundaries within which the banking
 | 5. Unit and Functional Testing            | September 26th to October 8th         |
 | 6. Integration with IE Bank API           | October 10th to October 15th          |
 | 7. Deployment of User Acceptance Testing (UAT) Environment | October 11th to October 15th |
+
+<img width="865" alt="Screenshot 2023-10-15 at 15 52 44" src="https://github.com/beaamoo/ie-bank-be/assets/118908954/c9f011f4-84d6-4341-aa22-041e23535854">
 
 | Milestones                                  | Completion Date  |
 |--------------------------------------------|------------------|
