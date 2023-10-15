@@ -28,14 +28,13 @@ User Acceptance Testing (UAT) Environment: In order to thoroughly test the appli
 The decision to develop this software upgrade is rooted in the need to remain competitive and meet the evolving demands of IE Bank Corp's customer base. The addition of a homepage and account creation functionality with extended attributes, such as the country, aligns with the expectations for a modern online banking experience. Furthermore, the strategic approach to technical debt, comprehensive testing, a streamlined development workflow, application monitoring, and meticulous testing environments underscores the commitment to not only improving customer experience but also ensuring the application's robustness, security, and long-term sustainability.
 
 # 2.0 Team Members
-- Performing Organizations and their Responsibilities:
-- Project Lead: Beatrice Mossberg
-- Title: Software Engineer
-- Role: Responsible for overseeing and developing the upgrade to the existing IE Bank Account Management Application.
+- Performing Organizations and their Responsibilities: Project Lead: Beatrice Mossberg
+Title: Software Engineer
+Role: Responsible for overseeing and developing the upgrade to the existing IE Bank Account Management Application.
 
 - Original Developer: Alvaro Guadamillas Herranz
-- Title: Senior Software Engineer
-- Role: The original developer of the application and an integral member of the team for knowledge transfer and consultation on the existing codebase.
+Title: Senior Software Engineer
+Role: The original developer of the application and an integral member of the team for knowledge transfer and consultation on the existing codebase.
 
 Technical Management and Control: The project will follow the GitHub Flow, with version control, code review, and pull request-based development. This approach ensures collaboration, code quality, and progress tracking. The project will embrace agile principles, facilitating adaptability to changing requirements and encouraging regular communication between team members. The team will adhere to industry standards and best practices in software development, ensuring code quality, security, and maintainability. Unit and functional testing will be integral to the development process. A detailed project plan will be created, outlining the timeline, milestones, and cost estimates. Regular reviews will be conducted to ensure adherence to these parameters.
 
