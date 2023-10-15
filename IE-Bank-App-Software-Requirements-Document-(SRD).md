@@ -2,6 +2,9 @@
 ## Product Description  
 The Bank Account Management System is being developed to enhance the online banking experience for IE Bank Corp. This software upgrade aims to provide a more user-friendly interface and additional features, improving account management and user interaction. The primary objectives of this project are as follows:
 
+<img width="1238" alt="Screenshot 2023-10-15 at 23 50 02" src="https://github.com/beaamoo/ie-bank-be/assets/118908954/78515321-4221-4edb-b49d-bf9814734528">
+
+
 **Upgrade Objectives**
 | Objective                    | Description                                                                                             |
 |------------------------------|---------------------------------------------------------------------------------------------------------|
@@ -351,7 +354,6 @@ In line with the schedule of milestones and deliverables for the IE Corp Bank Ma
 |---------------|------------------------------------------------------------|----------------------------------------------------------|
 | October 7th | Review assesses the development of the homepage and account creation features in the front-end component, focusing on design adherence and functionality. | Development of homepage and account creation features as per specifications, without major functionality gaps or issues. |
 
-
 # 9.0 Software Modeling
 
 ## 9.1 Use Case and Sequential model
@@ -406,7 +408,7 @@ This class model serves as the fundamental structure for managing bank accounts 
 
 ### Class Diagram
 
-
+<img width="541" alt="Screenshot 2023-10-15 at 23 59 21" src="https://github.com/beaamoo/ie-bank-be/assets/118908954/75aa2d34-9a4a-4ca4-b73d-3e6dea3f2035">
 
 # 10.0 SQA Requirements 
 **8. Software Quality Assurance (SQA) Requirements**
