@@ -4,12 +4,10 @@ The Bank Account Management System is being developed to enhance the online bank
 
 <img width="1238" alt="Screenshot 2023-10-15 at 23 50 02" src="https://github.com/beaamoo/ie-bank-be/assets/118908954/78515321-4221-4edb-b49d-bf9814734528">
 
+**Project Objectives**
 
-**Upgrade Objectives**
-| Objective                    | Description                                                                                             |
-|------------------------------|---------------------------------------------------------------------------------------------------------|
-| Enhanced User Experience      | Create an intuitive, efficient, and aesthetically pleasing web application that is easy for customers to navigate and interact with.                               |
-| Expanded Functionality        | Extend the existing application with new features, including a home page and account creation with additional parameters such as country selection.           |
+- **Enhanced User Experience:** Create an intuitive, efficient, and aesthetically pleasing web application that is easy for customers to navigate and interact with.
+- **Expanded Functionality:** Extend the existing application with new features, including a home page and account creation with additional parameters such as country selection.
 
 **Key Features and Capabilities**
 | Feature                       | Description                                                                                             |
