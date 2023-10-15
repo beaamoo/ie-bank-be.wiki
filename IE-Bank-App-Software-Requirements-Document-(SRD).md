@@ -2,29 +2,30 @@
 ## Product Description  
 The Bank Account Management System is being developed to enhance the online banking experience for IE Bank Corp. This software upgrade aims to provide a more user-friendly interface and additional features, improving account management and user interaction. The primary objectives of this project are as follows:
 
-- **Enhanced User Experience:** To create an intuitive, efficient, and aesthetically pleasing web application that is easy for customers to navigate and interact with.
+**Upgrade Objectives**
+| Objective                    | Description                                                                                             |
+|------------------------------|---------------------------------------------------------------------------------------------------------|
+| Enhanced User Experience      | Create an intuitive, efficient, and aesthetically pleasing web application that is easy for customers to navigate and interact with.                               |
+| Expanded Functionality        | Extend the existing application with new features, including a home page and account creation with additional parameters such as country selection.           |
 
-- **Expanded Functionality:** To extend the existing application with new features, including a home page and account creation with additional parameters such as country selection.
+**Key Features and Capabilities**
+| Feature                       | Description                                                                                             |
+|-------------------------------|---------------------------------------------------------------------------------------------------------|
+| Homepage Addition              | The upgrade will include a dedicated homepage that serves as the landing page for users. It will offer an overview of key account information and provide easy access to account-related actions. |
+| Account Creation               | The upgrade will enable customers to create new bank accounts through the web application. Customers will be able to specify account details, including account name, currency, and country, providing a more customizable and localized experience. |
+| Integration with IE Bank API   | The web application will interface with IE Bank's API on the backend to ensure real-time data retrieval and synchronization with the bank's core systems.    |
+| PostgreSQL Database            | The application will store and manage customer account data in a PostgreSQL database, ensuring data integrity and reliability. |
 
-## Key Features and Capabilities
-- **Homepage Addition:** The upgrade will include a dedicated homepage that serves as the landing page for users. It will offer an overview of key account information and provide easy access to account-related actions.
+**Technical Debt and Application Improvement**
+| Improvement                     | Description                                                                                                                                                                                                                                                                                                                                   |
+|---------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Unit and Functional Testing      | Unit tests and functional tests will be developed for the backend API code to maintain code quality and minimize the risk of regressions. These tests will ensure the correct functioning of new features and facilitate future updates and modifications with confidence.                                                            |
+| GitHub Flow                      | The upgrade will adopt the GitHub Flow as the branch-based workflow strategy. This approach promotes collaboration, code review, and robust version control. It enables efficient feature development and bug fixing while maintaining code quality through pull requests and continuous integration.                 |
+| Azure Application Insights       | Azure Application Insights will be integrated to proactively monitor the application and identify performance bottlenecks, errors, and user behavior. This monitoring solution will provide valuable insights into the application's usage, performance, and reliability, enabling prompt issue resolution and performance optimization.   |
+| User Acceptance Testing (UAT) Environment | A dedicated User Acceptance Testing (UAT) environment will be deployed to thoroughly test the application before releasing it to production. This environment will closely mimic the Production Environment, enabling comprehensive testing of new features and configurations, ensuring that the upgrade meets the highest standards of quality and reliability.  |
 
-- **Account Creation:** The upgrade will enable customers to create new bank accounts through the web application. Customers will be able to specify account details, including account name, currency, and country, providing a more customizable and localized experience.
 
-- **Integration with IE Bank API:** The web application will interface with IE Bank's API on the backend to ensure real-time data retrieval and synchronization with the bank's core systems.
-
-- **PostgreSQL Database:** The application will store and manage customer account data in a PostgreSQL database, ensuring data integrity and reliability.
-
-In addition to the existing application's limitations, such as the absence of a dedicated homepage and the inability to specify the account's country, the upgrade also strategically tackles technical debt to enhance the overall maintainability and performance of the application as follows:
-
-- **Unit and Functional Testing:** To maintain code quality and minimize the risk of regressions, unit tests and functional tests will be developed for the backend API code. This will not only ensure the correct functioning of new features but also facilitate future updates and modifications with confidence.
-
-- **GitHub Flow:** The upgrade will adopt the GitHub Flow as the branch-based workflow strategy. This approach promotes collaboration, code review, and robust version control. It enables efficient feature development and bug fixing while maintaining code quality through pull requests and continuous integration.
-
-- **Azure Application Insights and Monitoring:** To proactively monitor the application and identify performance bottlenecks, errors, and user behavior, Azure Application Insights will be integrated. This monitoring solution will provide valuable insights into the application's usage, performance, and reliability, enabling prompt issue resolution and performance optimization.
-
-- User Acceptance Testing (UAT) Environment: In order to thoroughly test the application before releasing it to production, a dedicated User Acceptance Testing (UAT) environment will be deployed. This environment will closely mimic the Production Environment, enabling comprehensive testing of new features and configurations. It ensures that the upgrade meets the highest standards of quality and reliability.
-
+## Project Rationale
 The decision to develop this software upgrade is rooted in the need to remain competitive and meet the evolving demands of IE Bank Corp's customer base. The addition of a homepage and account creation functionality with extended attributes, such as the country, aligns with the expectations for a modern online banking experience. Furthermore, the strategic approach to technical debt, comprehensive testing, a streamlined development workflow, application monitoring, and meticulous testing environments underscores the commitment to not only improving customer experience but also ensuring the application's robustness, security, and long-term sustainability.
 
 # 2.0 Team Members
@@ -33,7 +34,8 @@ The decision to develop this software upgrade is rooted in the need to remain co
 
 - **Original Developer:** Alvaro Guadamillas Herranz, Senior Software Engineer, the original developer of the application and an integral member of the team for knowledge transfer and consultation on the existing codebase.
 
-**Technical Management and Control: ** 
+**Technical Management and Control:** 
+
 The project will follow the GitHub Flow, with version control, code review, and pull request-based development. This approach ensures collaboration, code quality, and progress tracking. The project will embrace agile principles, facilitating adaptability to changing requirements and encouraging regular communication between team members. The team will adhere to industry standards and best practices in software development, ensuring code quality, security, and maintainability. Unit and functional testing will be integral to the development process. A detailed project plan will be created, outlining the timeline, milestones, and cost estimates. Regular reviews will be conducted to ensure adherence to these parameters.
 
 # 3.0 Assumptions, Constraints, Schedule and Design 
