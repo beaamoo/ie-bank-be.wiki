@@ -249,7 +249,7 @@ Data Archival: Archival processes are in place to move historical data to second
 Data Warehousing: While not explicitly mentioned in the structure, the application may include data warehousing capabilities for storing and aggregating historical data, which can be used for analytics, business intelligence, and reporting purposes. 
 
 # 8.0 Non-Functional / Operational Requirements  
-Describe the non-functional requirements; do not state how these requirements will be  satisfied. 
+
 ## 8.1 Security, Availability, Reliability, Recoverability and Business Continuity Describe the attributes of each of the topics listed  
 • Security - describe the requirements for application system security controls; such  as authentication and authorization 
 • Availability - System availability is the time when the application must be  available for use and times that are most acceptable for maintenance. 
@@ -258,23 +258,27 @@ Describe the non-functional requirements; do not state how these requirements wi
 • Business Continuity - Business continuity requirements capture the features and  actions pertaining to resumption of normal service, critical functions and  protection of data in the event of a catastrophic event.  
 
 ## 8.1.1 Security
+
 At this stage the application is designed to perform the primary functions with loose security requirements. In future upgrades could include meet stringent security requirements such as:
 Authentication: Users must be securely authenticated before accessing their accounts. This involves verifying user credentials, such as usernames and passwords.
 Authorization: Role-based access control ensures that only authorized users can perform specific actions and access certain data.
 Data Encryption: Sensitive data, including passwords and transaction data, must be encrypted both in transit and at rest to protect against unauthorized access.
 
-## 8.1.2 Availability: System availability is critical to banking operations. The application is expected to be available during specific timeframes:
+## 8.1.2 Availability
+
 Primary Availability: The application should be available for IE Corp users during normal business hours and extended hours for core services.
 
 Scheduled Maintenance: Maintenance windows are established during off-peak hours to minimize customer disruption. Routine maintenance and updates should be transparent to users.
 
 Recovery Time Objective (RTO): In the event of an outage, the application should aim to recover and be operational within a defined timeframe, minimizing downtime.
 
-## 8.1.3 Reliability: The system's reliability is fundamental to its functionality:
+## 8.1.3 Reliability
+
 Processing Reliability: The system is expected to process transactions and operations correctly and completely without unexpected failures or crashes.
 
 Fault Tolerance: The application must be able to handle common faults gracefully, such as network issues, without impacting the user experience.
-## 8.1.4 Recoverability: Recoverability mechanisms are in place to ensure minimal disruption in the event of failures:
+
+## 8.1.4 Recoverability
 
 Data Restoration: Data must be restorable in case of data corruption or loss.
 
@@ -282,7 +286,7 @@ System Restoration: The application should be capable of restoring normal functi
 
 Recovery Time: In the event of a system failure, recovery processes should aim to restore full functionality within a defined time period.
 
-## 8.1.5 Business Continuity: In the face of catastrophic events, the application ensures business continuity:
+## 8.1.5 Business Continuity
 
 Resumption of Normal Service: The system should be able to resume normal operations as quickly as possible.
 
@@ -290,35 +294,47 @@ Critical Functionality: Critical functions, such as access to essential account 
 
 Data Protection: Measures should be in place to protect customer and transaction data during catastrophic events, ensuring data integrity.
 
-8.2 Maintenance and Support  
-Describe maintenance and support requirements. 
+## 8.2 Maintenance and Support 
+
 Maintenance and support requirements are integral to the application's ongoing operation and development. These include:
 
 - Regular Updates: The application should receive regular updates to fix bugs, enhance security, and add new features.
 - Technical Support: Users and administrators should have access to technical support to address issues and inquiries.
 - Documentation: Comprehensive documentation is essential for maintaining the application and providing users with guidance.
 
-8.3 Performance, Capacity and Scalability 
+## 8.3 Performance, Capacity and Scalability 
+
 • Describe the Static and Dynamic numerical requirements (i.e. number of  simultaneous users, size of tables, number of task/transactions to be completed  per unit time). 
 • List the required capacities and expected volumes of major business transactions.  Estimate for at least 3-5 years. Expected volumes and capacities should be stated  in terms of current and future growth in business transactions. This input is used  to estimate the application's ability to either handle growing amounts of work or  to be readily enlarged (scalability).  
-8.3.1 Static and Dynamic Numerical Requirements: The system's performance and capacity must meet specified numerical requirements:
-Number of Simultaneous Users: The system should support a defined number of simultaneous users without degrading performance.
-Size of Tables: The database should efficiently manage tables with a specific tasks or transactions per unit of time without performance degradation.
-8.3.2 Capacity and Scalability: The application should be designed with capacity and scalability in mind:
-Capacity Requirements: The system should meet expected volumes and capacities of major business transactions for at least 3-5 years. These volumes should account for current and anticipated growth in business transactions.
-Scalability: The application's architecture should allow for easy expansion to accommodate growing workloads, ensuring the ability to handle increased transaction volumes in the future.
-8.4 Technical Reviews, Audits, and Walk-Through: Regular technical reviews and audits are scheduled as part of the application's development and maintenance:
-Review Meetings: Review meetings occur at defined intervals during the development and maintenance phases.
-Description of Reviews: Reviews encompass code quality, security assessments, and compliance with standards.
-Pass/Fail Criteria: Each review or audit has specific pass/fail criteria to ensure that the application meets defined quality, security, and compliance standards.
-number of records.
-Number of Task/Transactions: The application should handle a certain number of 
 
-8.4 Technical Reviews, Audits, and Walk-Through 
-Describe the schedule for review meetings, the description of the reviews, and the  pass/fail criteria. 
+## 8.3.1 Static and Dynamic Numerical Requirements
+
+Number of Simultaneous Users: The system should support a defined number of simultaneous users without degrading performance.
+
+Size of Tables: The database should efficiently manage tables with a specific tasks or transactions per unit of time without performance degradation.
+
+## 8.3.2 Capacity and Scalability
+
+Capacity Requirements: The system should meet expected volumes and capacities of major business transactions for at least 3-5 years. These volumes should account for current and anticipated growth in business transactions.
+
+Scalability: The application's architecture should allow for easy expansion to accommodate growing workloads, ensuring the ability to handle increased transaction volumes in the future.
+
+## 8.4 Technical Reviews, Audits, and Walk-Through: Regular technical reviews and audits are scheduled as part of the application's development and maintenance:
+
+Review Meetings: Review meetings occur at defined intervals during the development and maintenance phases.
+
+Description of Reviews: Reviews encompass code quality, security assessments, and compliance with standards.
+
+Pass/Fail Criteria: Each review or audit has specific pass/fail criteria to ensure that the application meets defined quality, security, and compliance standards.
+
+Number of Task/Transactions: The application should handle a certain number of records. 
+
+## 8.4 Technical Reviews, Audits, and Walk-Through 
+
 In line with the schedule of milestones and deliverables for the IE Corp Bank Management Application, a series of technical reviews, audits, and walk-throughs have been planned to ensure that the software meets quality, security, and compliance standards.
 
 ## 8.4.1 Schedule for Review Meetings:
+
 ### Requirements Document Refinement Review:
 - Schedule: Review to be conducted on September 20th.
 Description: This review focuses on the refinement and completeness of the requirements document, ensuring that all functional and non-functional requirements are well-documented and align with project goals.
@@ -326,19 +342,18 @@ Description: This review focuses on the refinement and completeness of the requi
 
 ### Technical Debt Assessment and Refactoring Review:
 - Schedule: Review to be conducted on September 30th.
-Description: This review centers on assessing and addressing technical debt in the application's codebase. It aims to identify and mitigate code quality issues and inefficiencies.
-
-Pass/Fail Criteria: The review should lead to the identification and planned resolution of technical debt items. Code quality and performance improvements should be evident.
+- Description: This review centers on assessing and addressing technical debt in the application's codebase. It aims to identify and mitigate code quality issues and inefficiencies.
+- Pass/Fail Criteria: The review should lead to the identification and planned resolution of technical debt items. Code quality and performance improvements should be evident.
 
 Homepage and Account Creation Features Development Review:
 - Schedule: Review to be conducted on October 7th.
-Description: This review examines the development of the homepage and account creation features within the front-end component. It assesses adherence to design specifications and functionality.
-
-Pass/Fail Criteria: The homepage and account creation features should be developed as per specifications, without major functionality gaps or issues.
+- Description: This review examines the development of the homepage and account creation features within the front-end component. It assesses adherence to design specifications and functionality.
+- Pass/Fail Criteria: The homepage and account creation features should be developed as per specifications, without major functionality gaps or issues.
 
 # 9.0 Software Modeling 
 ## 9.1 Use Case and Sequential model 
-Add Use Case and Sequence diagram/s and explain each use case. This sample table can  be useful to qualify each use case. 
+Add Use Case and Sequence diagram/s and explain each use case. This sample table can be useful to qualify each use case. 
+
 ## 9.2 Class model 
 Add Class diagram/s depicting the software. 
 
